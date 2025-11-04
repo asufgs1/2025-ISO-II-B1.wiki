@@ -1,0 +1,22 @@
+# **Welcome to the 2025-ISO-II-B1 wiki!**
+
+## **Introducción**
+En esta "wiki" iremos publicando los documentos y actas de reuniones transcurridas durante el desarrollo del trabajo de Laboratorio de Ingeniería del Software II.
+
+## **Historia**
+<Insertar enlace aquí>
+
+## **Autocríticas**
+<Insertar enlace aquí>
+
+## **Integrantes**
+    • Coordinador: Sergey Ghukasyan Poghosyan
+    • Secretario: Imane El harradji Aoury
+    • Expertos en GitHub: Víctor Cerrillo Arévalo y Chorouk chemmari
+    • Expertos en Maven: Arturo González Rojas y Adrián Díaz-Plaza Remesal
+
+## **Documentos**
+<Insertar enlace aquí>
+
+## **Repositorios**
+<Insertar enlace aquí>
