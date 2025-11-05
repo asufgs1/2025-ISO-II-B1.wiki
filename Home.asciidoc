@@ -16,7 +16,7 @@ En esta "wiki" iremos publicando los documentos y actas de reuniones transcurrid
 - **Expertos en Maven:** Arturo González Rojas y Adrián Díaz-Plaza Remesal  
 
 ## **Documentos**
-📄 [Descargar Requisitos y presupuestos.docx](docs/Requisitos y presupuestos.docx)
+📄 [Descargar Requisitos y presupuestos.docx](https://github.com/asufgs1/2025-ISO-II-B1/blob/main/docs/Requisitos%20y%20presupuestos.docx)
 
 ## **Repositorios**
 *Insertar enlace aquí*
