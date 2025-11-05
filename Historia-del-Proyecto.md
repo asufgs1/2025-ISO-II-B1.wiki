@@ -1,44 +1,53 @@
-# 📝 Acta 1 — Reparto de roles y planificación inicial
+# 📜 Historia del Proyecto — Equipo B.01
 
-📅 **Fecha:** 26/10/2025 
-⏱️ **Hora de inicio:** 17:00  
-⏱️ **Hora de fin:** 17:30  
-👥 **Lugar de reunión:** Teams
+> Página actualizada por el equipo B.01 · Asignatura: Ingeniería del Software · Curso 2025/2026  
 
----
+A comienzos del mes de **octubre de 2025**, dimos inicio al proyecto de la asignatura **Ingeniería del Software**, con el propósito de poner en práctica la gestión y el desarrollo de un producto real siguiendo el **Proceso Unificado de Desarrollo (PUD)** como metodología.
 
-## 👨‍💻 Participantes
-- Sergey Ghukasyan Poghosyan (Coordinador)
-- Imane El Harradji Aoury (Secretaria)
-- Víctor Cerrillo Arévalo (Experto en GitHub)
-- Chorouk Chemmari (Experta en GitHub)
-- Arturo González Rojas (Experto en Maven)
-- Adrián Díaz-Plaza Remesal (Experto en Maven)
+Nuestro equipo está formado por seis integrantes, cada uno con un rol asignado para garantizar una organización efectiva del trabajo:
+
+- **Coordinador:** Sergey Ghukasyan Poghosyan  
+- **Secretaria:** Imane El Harradji Aoury  
+- **Expertos en GitHub:** Víctor Cerrillo Arévalo y Chorouk Chemmari  
+- **Expertos en Maven:** Arturo González Rojas y Adrián Díaz-Plaza Remesal  
 
 ---
 
-## 📌 Objetivo de la reunión
-- Conocer a los integrantes
-- Organizar el equipo
-- Definir los roles de trabajo
+⚠️ *Haz clic en cualquiera de las reuniones para acceder al contenido completo del acta correspondiente.*
 
 ---
 
-## 🔹 Reparto de roles
-| Rol | Integrante(s) |
-|-----|---------------|
-| Coordinador | Sergey Ghukasyan Poghosyan |
-| Secretario | Imane El Harradji Aoury |
-| Expertos en GitHub | Víctor Cerrillo Arévalo, Chorouk Chemmari |
-| Expertos en Maven | Arturo González Rojas, Adrián Díaz-Plaza Remesal |
+## 🚀 Fase de Inicio — Inception
+
+### 🗓️ 26/10/2025
+📌 **Primer contacto y organización del equipo**  
+- Se llevó a cabo la reunión inicial del grupo  
+- Se asignaron los roles principales de trabajo  
+- Se estableció la estrategia de coordinación
+
+👉 Ver más detalles: **[Acta 1 — Reparto de roles](LINK_ACTA_1)**
 
 ---
 
-## 💡 Estrategia inicial de trabajo
-Se estableció la importancia de la comunicación continua, colaboración activa y correcta organización del proyecto desde el inicio.
+### 🗓️ 04/11/2025
+📌 **Definición de requisitos y estrategia PUD**  
+- Se analizaron los requisitos funcionales y no funcionales  
+- Se aprobaron en conjunto los requisitos del sistema  
+- Se repartieron los requisitos para iniciar los casos de uso  
+- Se estableció la metodología **PUD** para el desarrollo
+
+👉 Ver más detalles: **[Acta 2 — Requisitos y estrategia PUD](LINK_ACTA_2)**
 
 ---
 
-## ❓ Ruegos y preguntas
-- No se plantearon preguntas relevantes en esta primera reunión.
+## 🧭 Próximos pasos
+📍 Elaboración de los **diagramas de casos de uso**  
+📍 Organización de tareas mediante Issues en GitHub  
+📍 Planificación de la primera iteración del proyecto  
+
+---
+
+## 📈 Visualizaciones (se añadirán más adelante)
+
+
 
