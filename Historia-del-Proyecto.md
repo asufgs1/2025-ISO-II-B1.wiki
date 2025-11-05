@@ -17,7 +17,7 @@ Nuestro equipo está formado por seis integrantes, cada uno con un rol asignado 
 
 ---
 
-## 🚀 Fase de Inicio — Inception
+## 🚀 Fase de Inicio
 
 ### 🗓️ 26/10/2025
 📌 **Primer contacto y organización del equipo**  
