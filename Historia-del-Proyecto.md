@@ -36,7 +36,7 @@ Nuestro equipo está formado por seis integrantes, cada uno con un rol asignado 
 - Se repartieron los requisitos para iniciar los casos de uso  
 - Se estableció la metodología **PUD** para el desarrollo
 
-👉 Ver más detalles: **[Acta 2 — Requisitos y estrategia PUD](LINK_ACTA_2)**
+👉 Ver más detalles: **[Acta 2 — Requisitos y estrategia PUD](https://github.com/asufgs1/2025-ISO-II-B1/wiki/reuniones-Acta%E2%80%902%E2%80%90%E2%80%94%E2%80%90Requisitos%E2%80%90y%E2%80%90Estrategia%E2%80%90PUD)
 
 ---
 
