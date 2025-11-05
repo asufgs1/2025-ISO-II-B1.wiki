@@ -25,7 +25,7 @@ Nuestro equipo está formado por seis integrantes, cada uno con un rol asignado 
 - Se asignaron los roles principales de trabajo  
 - Se estableció la estrategia de coordinación
 
-👉 Ver más detalles: **[Acta 1 — Reparto de roles](/reuniones/Acta-1-—-Reparto-de-roles)
+👉 Ver más detalles: **[Acta 1 — Reparto de roles](https://github.com/asufgs1/2025-ISO-II-B1/wiki/reuniones-Acta%E2%80%901%E2%80%90%E2%80%94%E2%80%90Reparto%E2%80%90de%E2%80%90roles)
 
 ---
 
