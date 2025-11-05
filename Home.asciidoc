@@ -16,7 +16,7 @@ En esta "wiki" iremos publicando los documentos y actas de reuniones transcurrid
 - **Expertos en Maven:** Arturo González Rojas y Adrián Díaz-Plaza Remesal  
 
 ## **Documentos**
-*Insertar enlace aquí*
+📄 [Descargar Requisitos y presupuestos.docx](docs/Requisitos y presupuestos.docx)
 
 ## **Repositorios**
 *Insertar enlace aquí*
