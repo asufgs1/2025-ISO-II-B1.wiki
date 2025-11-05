@@ -25,7 +25,7 @@ Nuestro equipo está formado por seis integrantes, cada uno con un rol asignado 
 - Se asignaron los roles principales de trabajo  
 - Se estableció la estrategia de coordinación
 
-👉 Ver más detalles: **[Acta 1 — Reparto de roles]**(/reuniones/Acta-1-—-Reparto-de-roles)
+👉 Ver más detalles: **[Acta 1 — Reparto de roles](/reuniones/Acta-1-—-Reparto-de-roles)
 
 ---
 
