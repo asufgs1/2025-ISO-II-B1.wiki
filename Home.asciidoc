@@ -4,7 +4,7 @@
 En esta "wiki" iremos publicando los documentos y actas de reuniones transcurridas durante el desarrollo del trabajo de Laboratorio de Ingeniería del Software II.
 
 ## 📚 Historia del Proyecto
-➡️ [Historia del Proyecto](Historia-del-Proyecto)
+➡️ [Historia del Proyecto](/asufgs1/2025-ISO-II-B1/wiki/Historia-del-Proyecto)
 
 ## **Autocríticas**
 *Insertar enlace aquí*
