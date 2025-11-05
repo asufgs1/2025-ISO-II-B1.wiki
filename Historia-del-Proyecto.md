@@ -1,47 +1,44 @@
-# Título:
+# 📝 Acta 1 — Reparto de roles y planificación inicial
 
-Reparto de roles y planificación inicial
+📅 **Fecha:** 26/10/2025 
+⏱️ **Hora de inicio:** 17:00  
+⏱️ **Hora de fin:** 17:30  
+👥 **Lugar de reunión:** Teams
 
-# Fecha:
+---
 
-26/10/2024
+## 👨‍💻 Participantes
+- Sergey Ghukasyan Poghosyan (Coordinador)
+- Imane El Harradji Aoury (Secretaria)
+- Víctor Cerrillo Arévalo (Experto en GitHub)
+- Chorouk Chemmari (Experta en GitHub)
+- Arturo González Rojas (Experto en Maven)
+- Adrián Díaz-Plaza Remesal (Experto en Maven)
 
-# Hora de inicio:
+---
 
-17:00
+## 📌 Objetivo de la reunión
+- Conocer a los integrantes
+- Organizar el equipo
+- Definir los roles de trabajo
 
-Hora de fin
+---
 
-17:30
+## 🔹 Reparto de roles
+| Rol | Integrante(s) |
+|-----|---------------|
+| Coordinador | Sergey Ghukasyan Poghosyan |
+| Secretario | Imane El Harradji Aoury |
+| Expertos en GitHub | Víctor Cerrillo Arévalo, Chorouk Chemmari |
+| Expertos en Maven | Arturo González Rojas, Adrián Díaz-Plaza Remesal |
 
-# Participantes:
+---
 
-Sergey Ghukasyan Poghosyan
+## 💡 Estrategia inicial de trabajo
+Se estableció la importancia de la comunicación continua, colaboración activa y correcta organización del proyecto desde el inicio.
 
-Imane El Harradji Aoury
+---
 
-Víctor Cerrillo Arévalo
+## ❓ Ruegos y preguntas
+- No se plantearon preguntas relevantes en esta primera reunión.
 
-Chorouk Chemmari
-
-Arturo González Rojas
-
-Adrián Díaz-Plaza Remesal
-
-# Detalles de la reunión:
-
-Se realizó una reunión con todos los integrantes del equipo para definir la estructura de trabajo del grupo y asignar los roles principales dentro del proyecto. Tras una breve presentación de cada miembro, se acordó el siguiente reparto de responsabilidades:
-
-Coordinador: Sergey Ghukasyan Poghosyan
-
-Secretario: Imane El Harradji Aoury
-
-Expertos en GitHub: Víctor Cerrillo Arévalo y Chorouk Chemmari
-
-Expertos en Maven: Arturo González Rojas y Adrián Díaz-Plaza Remesal
-
-Durante la reunión también se expuso la estrategia inicial de trabajo, basada en la colaboración activa, la responsabilidad compartida y la comunicación constante entre los miembros del equipo.
-
-# Ruegos y preguntas:
-
-No se plantearon dudas, ya que esta primera reunión se centró únicamente en la definición de roles y la organización básica del grupo.
