@@ -35,7 +35,7 @@ Para avanzar en el diseño inicial del sistema, se asignaron los requisitos func
 | Sergey Ghukasyan Poghosyan | RF16-RF20 |
 | Imane El Harradji Aoury | RF11-RF15 |
 | Víctor Cerrillo Arévalo | RF06-RF10 |
-| Chorouk Chemmari | RF25-RF29 |
+| Chorouk Chemmari | RF25-RF27 |
 | Arturo González Rojas | RF21-RF25 |
 | Adrián Díaz-Plaza Remesal | RF01-RF05 |
 
