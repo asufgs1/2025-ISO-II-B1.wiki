@@ -3,22 +3,20 @@
 ## **Introducción**
 En esta "wiki" iremos publicando los documentos y actas de reuniones transcurridas durante el desarrollo del trabajo de Laboratorio de Ingeniería del Software II.
 
-## Historia del Proyecto
-
-➡️ [Historia del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Historia-del-Proyecto)
-
+## 📚 Historia del Proyecto
+➡️ [Historia del Proyecto](Historia-del-Proyecto)
 
 ## **Autocríticas**
-<Insertar enlace aquí>
+*Insertar enlace aquí*
 
 ## **Integrantes**
-    • Coordinador: Sergey Ghukasyan Poghosyan
-    • Secretario: Imane El harradji Aoury
-    • Expertos en GitHub: Víctor Cerrillo Arévalo y Chorouk chemmari
-    • Expertos en Maven: Arturo González Rojas y Adrián Díaz-Plaza Remesal
+- **Coordinador:** Sergey Ghukasyan Poghosyan  
+- **Secretario:** Imane El harradji Aoury  
+- **Expertos en GitHub:** Víctor Cerrillo Arévalo y Chorouk chemmari  
+- **Expertos en Maven:** Arturo González Rojas y Adrián Díaz-Plaza Remesal  
 
 ## **Documentos**
-<Insertar enlace aquí>
+*Insertar enlace aquí*
 
 ## **Repositorios**
-<Insertar enlace aquí>
+*Insertar enlace aquí*
