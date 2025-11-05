@@ -4,7 +4,7 @@
 En esta "wiki" iremos publicando los documentos y actas de reuniones transcurridas durante el desarrollo del trabajo de Laboratorio de Ingeniería del Software II.
 
 ## Historia del Proyecto
-📌 [Ir a la historia del proyecto](./Historia-del-Proyecto)
+📌[Historia del Proyecto](Historia-del-Proyecto)
 
 
 ## **Autocríticas**
