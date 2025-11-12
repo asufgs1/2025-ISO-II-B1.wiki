@@ -1,22 +1,31 @@
-# **Welcome to the 2025-ISO-II-B1 wiki!**
+# 🏠 Bienvenidos al Wiki del Proyecto — Equipo B.01
 
-## **Introducción**
-En esta "wiki" iremos publicando los documentos y actas de reuniones transcurridas durante el desarrollo del trabajo de Laboratorio de Ingeniería del Software II.
+¡Hola! 👋  
+Este espacio reúne toda la documentación del proyecto desarrollado en la asignatura **Ingeniería del Software II (Curso 2025/2026)**.  
+Aquí encontrarás la historia del proyecto, las actas de reunión, los documentos técnicos y los avances de cada iteración.
 
-## 📚 Historia del Proyecto
-[Historia del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Historia-del-Proyecto)
+---
 
-## **Autocríticas**
-*Insertar enlace aquí*
+## 📚 Índice
+- 📜 [Historia del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Historia-del-Proyecto)
+- 📅 [Actas de Reunión](https://github.com/imane-hrd/Example-wiki/wiki/Actas%E2%80%90de%E2%80%90Reunion)
+- 🧩 [Diseño y Componentes](./Diseño-y-Componentes)
+- 🚀 [Iteraciones](./Iteraciones)
+- 📈 [Calidad y Autoevaluaciones](./Calidad-y-Autoevaluaciones)
+- 📂 [Recursos y Archivos](https://github.com/imane-hrd/Example-wiki/wiki/Archivos)
 
-## **Integrantes**
-- **Coordinador:** Sergey Ghukasyan Poghosyan  
-- **Secretario:** Imane El harradji Aoury  
-- **Expertos en GitHub:** Víctor Cerrillo Arévalo y Chorouk chemmari  
-- **Expertos en Maven:** Arturo González Rojas y Adrián Díaz-Plaza Remesal  
+---
 
-## **Documentos**
-📄 [Descargar Requisitos y presupuestos.docx](https://github.com/asufgs1/2025-ISO-II-B1/blob/main/docs/Requisitos%20y%20presupuestos.docx)
+## 👥 Integrantes del Equipo B.01
+| Rol | Integrante(s) |
+|------|---------------|
+| 👨‍💼 Coordinador | Sergey Ghukasyan Poghosyan |
+| 📝 Secretaria | Imane El Harradji Aoury |
+| 💻 Expertos en GitHub | Víctor Cerrillo Arévalo, Chorouk Chemmari |
+| ⚙️ Expertos en Maven | Arturo González Rojas, Adrián Díaz-Plaza Remesal |
 
-## **Repositorios**
-*Insertar enlace aquí*
+---
+
+💬 *“El éxito de un proyecto depende de la colaboración, la comunicación y la constancia del equipo.”*
+
+
