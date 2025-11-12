@@ -19,13 +19,13 @@ El equipo B.01 está compuesto por seis integrantes, cada uno con roles definido
 Desde octubre de 2025, el equipo ha trabajado de manera colaborativa en la planificación y desarrollo del proyecto:
 
 - **26/10/2025:** Se realizó la primera reunión para definir roles y organizar el trabajo del equipo.  
-  👉 [Acta 1 — Reparto de Roles](https://github.com/asufgs1/2025-ISO-II-B1/wiki/reuniones-Acta%E2%80%901%E2%80%90%E2%80%94%E2%80%90Reparto%E2%80%90de%E2%80%90roles)  
+  👉 [Acta 1 — Reparto de Roles](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)  
 
 - **04/11/2025:** Se analizaron los requisitos del sistema y se definió la estrategia de trabajo utilizando PUD como metodología de referencia.  
-  👉 [Acta 2 — Requisitos y Estrategia PUD](https://github.com/imane-hrd/Example-wiki/wiki/Actas%E2%80%90de%E2%80%90Reunion)  
+  👉 [Acta 2 — Requisitos y Estrategia PUD](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)  
 
 - **12/11/2025:** Se organizó la agenda completa del proyecto, definiendo responsabilidades en gestión de calidad y configuración, y planificando la distribución de tareas.  
-  👉 [Acta 3 — Agenda del Proyecto](https://github.com/imane-hrd/Example-wiki/wiki/Actas%E2%80%90de%E2%80%90Reunion)  
+  👉 [Acta 3 — Agenda del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)  
 
 ## 🧭 Próximos pasos
 - Elaborar los diagramas de casos de uso.  
