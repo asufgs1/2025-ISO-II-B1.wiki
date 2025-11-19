@@ -25,7 +25,10 @@ Desde octubre de 2025, el equipo ha trabajado de manera colaborativa en la plani
   👉 [Acta 2 — Requisitos y Estrategia PUD](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)  
 
 - **12/11/2025:** Se organizó la agenda completa del proyecto, definiendo responsabilidades en gestión de calidad y configuración, y planificando la distribución de tareas.  
-  👉 [Acta 3 — Agenda del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)  
+  👉 [Acta 3 — Agenda del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion) 
+
+- **18/11/2025:** Se planificaron las iteraciones del proyecto y se acordaron los diagramas a desarrollar en esta fase.
+  👉 [Acta 4 — Planificación de Iteraciones](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion) 
 
 ## 🧭 Próximos pasos
 - Elaborar los diagramas de casos de uso.  
