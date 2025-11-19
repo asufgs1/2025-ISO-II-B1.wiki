@@ -91,6 +91,47 @@ Cada acta incluye su resumen y acuerdos principales.
 
 
 ---
+## 🗓️ Acta 4 — Planificación de Iteraciones y Diagramas del Proyecto
+
+🧾 **Resumen general**  
+📅 **Fecha:** 18/11/2025  
+⏱️ **Hora:** 20:30 – 21:00  
+💻 **Lugar:** Microsoft Teams  
+👥 **Asistentes:** Todos los miembros del equipo  
+
+---
+
+🎯 **Temas tratados**
+- Definición de cómo dividir las **iteraciones** del proyecto.  
+- Selección de la **iteración inicial** que desarrollará el equipo.  
+- Decisión de los **diagramas** necesarios para esta fase del proyecto.  
+
+---
+
+🧩 **Planificación de Iteraciones**
+
+| Elemento | Decisión |
+|----------|----------|
+| 🔄 División de iteraciones | Se acordó la estructura general y el número de iteraciones. |
+| 🚀 Iteración inicial | El equipo comenzará con la **Iteración 1**. |
+| 📌 Enfoque | Avanzar de forma incremental. |
+
+---
+
+📊 **Diagramas acordados para esta fase**
+
+| Tipo de diagrama | Objetivo |
+|------------------|----------|
+| 🧩 **Casos de Uso** | Definir interacciones principales del sistema. |
+| 🔀 **Secuencia** | Describir el flujo de mensajes entre objetos. |
+| 🔗 **Comunicación** | Mostrar relaciones y colaboración entre objetos. |
+
+---
+
+📌 **Acuerdos finales**
+> El equipo trabajará de forma coordinada en los diagramas seleccionados y avanzará con la Iteración 1 siguiendo el enfoque incremental acordado.
+
+---
 
 ## 🧭 Próximas Actas
 🆕 A medida que se celebren nuevas reuniones, se añadirán aquí con sus documentos.
