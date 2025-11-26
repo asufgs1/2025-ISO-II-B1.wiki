@@ -132,7 +132,111 @@ Cada acta incluye su resumen y acuerdos principales.
 > El equipo trabajará de forma coordinada en los diagramas seleccionados y avanzará con la Iteración 1 siguiendo el enfoque incremental acordado.
 
 ---
+## 🗓️ Acta 5 — División de Iteraciones y Planificación de Fases del Proyecto
 
+🧾 **Resumen general**  
+📅 **Fecha:** 23/11/2025  
+⏱️ **Hora:** 17:00 – 18:00  
+💻 **Lugar:** Microsoft Teams  
+👥 **Asistentes:** Todos los miembros del equipo  
+
+---
+
+### 🎯 **Temas tratados**
+
+1. ✅ Reparto detallado de las **iteraciones** del proyecto.  
+2. ✅ Discusión sobre los **diagramas** que se desarrollarán en las próximas entregas.  
+3. ✅ Definición de las **fases del proyecto** según la metodología PUD:  
+   - **Inicio (Inception)**  
+   - **Elaboración (Elaboration)**  
+   - **Construcción (Construction)**  
+   - **Transición y Pruebas (Testing / Transition)**  
+
+---
+
+### 🔧 **Reparto de Iteraciones**
+
+| Iteración | Responsables |
+|-----------|--------------|
+| Iteración 1 | Imane El Harradji Aoury & Chorouk Chemmari |
+| Iteración 2 | Imane El Harradji Aoury & Chorouk Chemmari |
+| Iteración 3 | Víctor Cerrillo Arévalo & Adrián Díaz-Plaza Remesal |
+| Iteración 4 | Víctor Cerrillo Arévalo & Adrián Díaz-Plaza Remesal |
+| Iteración 5 | Sergey Ghukasyan Poghosyan & Arturo González Rojas |
+| Iteración 6 | Sergey Ghukasyan Poghosyan & Arturo González Rojas |
+
+---
+
+### 📘 **Diagramas a desarrollar**
+
+Los diagramas acordados para esta fase del proyecto son:
+
+- **Use Case Diagram (Casos de uso)**  
+- **Dynamic View — Communication Diagram**  
+- **Static View — Design Class Diagram**
+
+---
+
+### 📌 **Acuerdos finales**
+
+> Se estableció una división clara de las iteraciones entre los integrantes del equipo.  
+> Cada grupo trabajará en sus iteraciones correspondientes y en los diagramas asignados.  
+> Se definió que el proyecto continuará avanzando según las fases indicadas del PUD.  
+> La documentación será actualizada regularmente en el repositorio de GitHub.
+
+---
+## 🗓️ Acta 5 — División de Iteraciones y Planificación de Fases del Proyecto
+
+🧾 **Resumen general**  
+📅 **Fecha:** 23/11/2025  
+⏱️ **Hora:** 17:00 – 18:00  
+💻 **Lugar:** Microsoft Teams  
+👥 **Asistentes:** Todos los miembros del equipo  
+
+---
+
+### 🎯 **Temas tratados**
+
+1. ✅ Reparto detallado de las **iteraciones** del proyecto.  
+2. ✅ Discusión sobre los **diagramas** que se desarrollarán en las próximas entregas.  
+3. ✅ Definición de las **fases del proyecto** según la metodología PUD:  
+   - **Inicio (Inception)**  
+   - **Elaboración (Elaboration)**  
+   - **Construcción (Construction)**  
+   - **Transición y Pruebas (Testing / Transition)**  
+
+---
+
+### 🔧 **Reparto de Iteraciones**
+
+| Iteración | Responsables |
+|-----------|--------------|
+| Iteración 1 y 2 | Imane El Harradji Aoury & Chorouk Chemmari |
+| Iteración 3 y 4 | Víctor Cerrillo Arévalo & Adrián Díaz-Plaza Remesal |
+| Iteración 5 y 6 | Sergey Ghukasyan Poghosyan & Arturo González Rojas |
+
+
+
+---
+
+### 📘 **Diagramas a desarrollar**
+
+Los diagramas acordados para esta fase del proyecto son:
+
+- **Diagramas de Casos de uso**  
+- **Vista Estática — Diagrama de Clases de Diseño**  
+- **Vista Dinámica — Diagrama de Comunicación**
+
+---
+
+### 📌 **Acuerdos finales**
+
+> Se estableció una división clara de las iteraciones entre los integrantes del equipo.  
+> Cada grupo trabajará en sus iteraciones correspondientes y en los diagramas asignados.  
+> Se definió que el proyecto continuará avanzando según las fases indicadas del PUD.  
+> La documentación será actualizada regularmente en el repositorio de GitHub.
+
+---
 ## 🧭 Próximas Actas
 🆕 A medida que se celebren nuevas reuniones, se añadirán aquí con sus documentos.
 
