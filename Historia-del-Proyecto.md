@@ -36,6 +36,10 @@ Desde octubre de 2025, el equipo ha trabajado de manera colaborativa en la plani
 - **10/12/2025:** Reunión con el profesor de prácticas para analizar el retraso del proyecto, reorganizar el trabajo de las iteraciones y redefinir la estrategia del trabajo teórico.  
   👉 [Acta 6 — Reorganización del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)
 
+- **10/12/2025:** Reunión interna de urgencia tras la reunión con el profesor para planificar las siguientes reuniones, reconocer el retraso acumulado y dividir las iteraciones restantes.  
+  👉 [Acta 7 — Reunión Interna de Seguimiento](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)
+
+
 
 ## 🧭 Próximos pasos
 - Elaborar los diagramas confirmados:  
