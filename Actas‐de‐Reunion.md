@@ -292,7 +292,66 @@ Tras discutirlo con el profesor de prácticas, se acordó que:
 
 ---
 
+## 🗓️ Acta 8 — Actualización de Iteraciones y Organización de la Wiki
+
+🧾 **Resumen general**  
+📅 **Fecha:** 12/12/2025  
+⏱️ **Hora:** 18:00 – 20:30  
+💻 **Lugar:** Microsoft Teams  
+👥 **Asistentes:** Imane El Harradji Aoury, Adrián Díaz-Plaza Remesal, Sergey Ghukasyan Poghosyan, Chorouk Chemmari, Víctor Cerrillo Arévalo  
+
+---
+
+### 🎯 **Temas tratados**
+
+1. 📤 Subida de las iteraciones pendientes al repositorio GitHub.  
+2. 🔄 Reparto y confirmación de las iteraciones restantes del proyecto.  
+3. 🧩 Organización, revisión y mejora de la estructura de la wiki.
+
+---
+
+### 🔧 **Reparto de Iteraciones**
+
+| Integrante | Iteración |
+|----------|-----------|
+| Adrián Díaz-Plaza Remesal | Iteración 13 |
+| Chorouk Chemmari | Iteración 14 |
+| Sergey Ghukasyan Poghosyan | Iteración 15 |
+| Víctor Cerrillo Arévalo | Iteración 16 |
+| Imane El Harradji Aoury | Iteración 17 |
+| Arturo González Rojas | Iteración 18 |
+
+---
+
+📅 **Fechas límite acordadas**
+
+Se acordó como **fecha límite para la finalización de las iteraciones el 14 de diciembre**.  
+Asimismo, se estableció como **fecha límite para la subida ordenada de las distintas fases al repositorio GitHub**, conforme a los roles definidos, **el 16 de diciembre**.
+
+---
+
+### 📘 **Iteraciones ya Subidas**
+
+| Iteración | Responsable |
+|----------|-------------|
+| Iteración 7 | Sergey Ghukasyan Poghosyan |
+| Iteración 8 | Arturo González Rojas |
+| Iteración 9 | Imane El Harradji Aoury |
+| Iteración 10 | Chorouk Chemmari |
+| Iteración 11 | Adrián Díaz-Plaza Remesal |
+| Iteración 12 | Víctor Cerrillo Arévalo |
+
+---
+
+### 📌 **Acuerdos finales**
+
+> Se confirmó la correcta subida de las iteraciones ya finalizadas.  
+> Se estableció un formato común para la documentación en la wiki.  
+> El equipo continuará actualizando el repositorio de forma organizada y coherente.
+
+---
 
 ## 🧭 Próximas Actas
-🆕 A medida que se celebren nuevas reuniones, se añadirán aquí con sus documentos.
+🆕 A medida que se celebren nuevas reuniones, se añadirán aquí sus correspondientes actas.
+
 
