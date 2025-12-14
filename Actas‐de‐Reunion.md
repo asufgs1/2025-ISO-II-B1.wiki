@@ -258,6 +258,41 @@ Tras discutirlo con el profesor de prácticas, se acordó que:
 
 ---
 
+## 🗓️ Acta 7 — Reunión Interna de Seguimiento y Planificación Urgente
+
+🧾 **Resumen general**  
+📅 **Fecha:** 10/12/2025  
+⏱️ **Hora:** 18:15 – 19:00  
+💻 **Lugar:** Microsoft Teams  
+👥 **Asistentes:** Imane El Harradji Aoury, Adrián Díaz-Plaza Remesal, Chorouk Chemmari, Arturo González Rojas  
+
+---
+
+### 🎯 **Temas tratados**
+
+1. 🚨 Evaluación del estado actual del proyecto y del retraso acumulado.  
+2. 🗓️ Organización de la próxima reunión de trabajo.  
+3. 🔄 División de las iteraciones restantes.  
+4. 📈 Necesidad de avanzar de forma continua y coordinada.
+
+---
+
+### 🔧 **Decisiones tomadas**
+
+- Se acordó aumentar el ritmo de trabajo durante los próximos días.  
+- Se repartieron las iteraciones restantes entre los asistentes.  
+- Cada integrante asumió el compromiso de cumplir los plazos establecidos.
+
+---
+
+### 📌 **Acuerdos finales**
+
+> El equipo reconoció el retraso del proyecto y decidió actuar de manera inmediata.  
+> Se estableció una planificación clara para las siguientes reuniones y entregas.
+
+---
+
+
 ## 🧭 Próximas Actas
 🆕 A medida que se celebren nuevas reuniones, se añadirán aquí con sus documentos.
 
