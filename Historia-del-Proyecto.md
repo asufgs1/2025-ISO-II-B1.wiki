@@ -39,6 +39,9 @@ Desde octubre de 2025, el equipo ha trabajado de manera colaborativa en la plani
 - **10/12/2025:** Reunión interna de urgencia tras la reunión con el profesor para planificar las siguientes reuniones, reconocer el retraso acumulado y dividir las iteraciones restantes.  
   👉 [Acta 7 — Reunión Interna de Seguimiento](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)
 
+- **12/12/2025:** Reunión de trabajo para subir las iteraciones pendientes, asignar las iteraciones restantes y organizar la estructura de la wiki del proyecto.  
+  👉 [Acta 8 — Actualización de Iteraciones y Wiki](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)
+
 
 
 ## 🧭 Próximos pasos
