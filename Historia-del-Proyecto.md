@@ -45,10 +45,6 @@ Desde octubre de 2025, el equipo ha trabajado de manera colaborativa en la plani
 
 
 ## 🧭 Próximos pasos
-- Elaborar los diagramas confirmados:  
-  - Casos de Uso  
-  - Diagrama de Clases de Diseño (Vista Estática)  
-  - Diagrama de Comunicación (Vista Dinámica)
 - Crear Issues en GitHub para organizar las iteraciones asignadas.  
 - Continuar con la fase de Elaboración según el PUD.  
 
