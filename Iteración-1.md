@@ -135,8 +135,8 @@ Todas las pruebas se ejecutaron con éxito:
 | Requisitos | Imane | ✅ Completado | Análisis textual |
 | Análisis | Imane | ✅ Completado | Diagramas de clases de análisis creados |
 | Diseño | Imane | ✅ Completado | Diagramas de clases y secuencia de diseño finalizados |
-| Implementación | Victor, Sergey | ✅ Completado | Ingeniería directa aplicada, código generado |
-| Pruebas | Adrián, Arturo | ✅ Completado | Todas las pruebas unitarias pasadas |
+| Implementación | Victor | ✅ Completado | Ingeniería directa aplicada, código generado |
+| Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas |
 
 **⏱️ Horas Totales:** 21 h  
 **💰 Coste Total:** 970 €  
