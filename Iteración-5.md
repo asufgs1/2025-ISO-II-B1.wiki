@@ -89,7 +89,7 @@ En esta fase se generaron los métodos y clases de los diagramas en Eclipse apli
 El código está disponible en las siguientes ramas:
 
 ** Aplicación Cliente:**
-- Rama: [`ClienteComponente05`](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente04/src/Cliente/Componente04)
+- Rama: [`ClienteComponente04`](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente04/src/Cliente/Componente04)
 
 ---
 
