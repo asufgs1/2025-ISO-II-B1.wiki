@@ -10,7 +10,6 @@ Aquí encontrarás la historia del proyecto, las actas de reunión, los document
 - 📜 [Historia del Proyecto](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Historia-del-Proyecto)
 - 📅 [Actas de Reunión](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)
 - 🧩 [Diseño y Componentes](./Diseño-y-Componentes)
-- 🚀 [Iteraciones](./Iteraciones)
 - 📈 [Calidad y Autoevaluaciones](./Calidad-y-Autoevaluaciones)
 - 📂 [Recursos y Archivos](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Archivos)
 
