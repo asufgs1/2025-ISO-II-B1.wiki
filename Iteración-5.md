@@ -59,14 +59,14 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 
 ####  Aplicación Cliente:
 
-<img width="1446" height="475" alt="Captura" src="https://github.com/user-attachments/assets/8236fd67-5721-4b85-8f90-45a8c4b67b6c" />
+<img width="1126" height="343" alt="Captura" src="https://github.com/user-attachments/assets/df258d21-fc24-4ce3-a8bf-90640e8c1fa0" />
 
 ---
 
 ###  Vista Dinámica - Diagrama de Secuencia de Diseño
 
 ####  Aplicación Cliente:
-<img width="1466" height="698" alt="Captura" src="https://github.com/user-attachments/assets/50e3e05b-28fb-4452-a49f-8402e1568088" />
+<img width="1293" height="748" alt="Captura" src="https://github.com/user-attachments/assets/3c1989fc-14ce-4a60-aaf1-22f8a334b5e5" />
 
 
 ---
