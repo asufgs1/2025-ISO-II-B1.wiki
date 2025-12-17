@@ -12,9 +12,22 @@
 
 **✨ Fase de Elaboración**
 * [Iteración 1](Iteración-1)
-
+* [Iteración 2](Iteración-2)
+* [Iteración 3](Iteración-3)
+* [Iteración 4](Iteración-4)
 * [Iteración 5](Iteración-5)
+* [Iteración 6](Iteración-6)
 
+**🛠️ Fase de Construcción**
+* [Iteración 7](Iteración-7)
 * [Iteración 8](Iteración-8)
-
+* [Iteración 9](Iteración-9)
+* [Iteración 10](Iteración-10)
+* [Iteración 11](Iteración-11)
+* [Iteración 12](Iteración-12)
+* [Iteración 13](Iteración-13)
+* [Iteración 14](Iteración-14)
+* [Iteración 15](Iteración-15)
+* [Iteración 16](Iteración-16)
+* [Iteración 17](Iteración-17)
 * [Iteración 18](Iteración-18)
