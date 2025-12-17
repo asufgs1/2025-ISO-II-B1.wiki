@@ -4,9 +4,9 @@
 
 El Requisito Funcional 8 (RF08) ha sido mapeado al Caso de Uso 8 (CDU8), definido en la **Iteración 0**. Este caso de uso se considera únicamente de tipo cliente por lo que no será necesario implementarlo en la Aplicación Servidor, únicamente será necesario en la Aplicación Cliente.
 
-**RF05:** El sistema debe permitir realizar búsquedas filtradas por asignatura, autor, título, tema o tipo de material. 
+**RF08:** El sistema debe gestionar el historial de préstamos de cada usuario.
 
-Dado que esta iteración forma parte de la **Fase de Elaboración**, se centra en desarrollar uno de los casos de uso más críticos del sistema. La posibilidad del usuario de poder realizar búsquedas filtradas por diversas categorías.
+Dado que esta iteración forma parte de la **Fase de Elaboración**, se centra en desarrollar uno de los casos de uso más críticos del sistema. La posibilidad del usuario de ver el historial de prestamos
 
 ---
 
@@ -28,10 +28,9 @@ Esta fase incluye el desarrollo de las siguientes tareas en el archivo `.vpp`:
 
 ###  Análisis Textual del Caso de Uso
 
-El análisis textual describe los flujos principales y alternativos del caso de uso CDU6 - Realizar búsquedas filtradas
+El análisis textual describe los flujos principales y alternativos del caso de uso CDU8 - Gestionar historial de prestamos
 
-<img width="1175" height="196" alt="Captura" src="https://github.com/user-attachments/assets/14dcf9d9-abbe-4d94-a2c8-6280183a6e78" />
-
+<img width="838" height="257" alt="Captura" src="https://github.com/user-attachments/assets/ee025d3d-2052-48af-9442-b388432e3777" />
 
 ---
 
@@ -45,7 +44,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 
 ####  Aplicación Cliente:
 
-<img width="641" height="386" alt="Captura" src="https://github.com/user-attachments/assets/70655712-ebef-4616-87f6-a8e57c074522" />
+<img width="805" height="374" alt="Captura" src="https://github.com/user-attachments/assets/72128ada-edc4-496e-81b3-987290cdd64d" />
 
 ---
 
@@ -59,15 +58,14 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 
 ####  Aplicación Cliente:
 
-<img width="1446" height="475" alt="Captura" src="https://github.com/user-attachments/assets/8236fd67-5721-4b85-8f90-45a8c4b67b6c" />
+<img width="1601" height="506" alt="Captura" src="https://github.com/user-attachments/assets/9d02ec39-f700-4789-8cfc-3dd65c5f5469" />
 
 ---
 
 ###  Vista Dinámica - Diagrama de Secuencia de Diseño
 
 ####  Aplicación Cliente:
-<img width="1466" height="698" alt="Captura" src="https://github.com/user-attachments/assets/50e3e05b-28fb-4452-a49f-8402e1568088" />
-
+<img width="1545" height="626" alt="Captura" src="https://github.com/user-attachments/assets/80e156ee-33c4-43d2-a3b5-e4df91613740" />
 
 ---
 
@@ -79,8 +77,7 @@ En esta fase se generaron los métodos y clases de los diagramas en Eclipse apli
 ###  Diagrama de Clases de Implementación
 
 ####  Aplicación Cliente:
-<img width="352" height="454" alt="Captura" src="https://github.com/user-attachments/assets/1981b83f-d179-405b-baf4-d5e9af0fbe1b" />
-
+<img width="320" height="420" alt="Captura" src="https://github.com/user-attachments/assets/8a23359b-5b32-4869-826a-0aed2ceee8ec" />
 
 ---
 
@@ -89,7 +86,7 @@ En esta fase se generaron los métodos y clases de los diagramas en Eclipse apli
 El código está disponible en las siguientes ramas:
 
 ** Aplicación Cliente:**
-- Rama: [`ClienteComponente04`](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente04/src/Cliente/Componente04)
+- Rama: [`ClienteComponente07`](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente07/src/Cliente/Componente07)
 
 ---
 
@@ -104,7 +101,7 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 ####  Aplicación Cliente:
 Todas las pruebas se ejecutaron con éxito:
 
-<img width="430" height="261" alt="Captura" src="https://github.com/user-attachments/assets/4704ebfb-51fa-4acf-a2bc-180019488f5f" />
+<img width="268" height="213" alt="Captura" src="https://github.com/user-attachments/assets/104f89fd-dec8-46ae-86f4-51acda08b8f9" />
 
 ---
 
