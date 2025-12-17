@@ -81,6 +81,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 ##  Implementación
 
 **👤 Realizado por:** Victor
+
 En esta fase se generaron los métodos y clases de los diagramas en Eclipse aplicando **Ingeniería Directa (Forward Engineering)**.
 
 ###  Diagrama de Clases de Implementación
