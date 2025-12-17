@@ -12,3 +12,9 @@
 
 **✨ Fase de Elaboración**
 * [Iteración 1](Iteración-1)
+
+* [Iteración 6](Iteración-6)
+
+* [Iteración 8](Iteración-8)
+
+* [Iteración 18](Iteración-18)
