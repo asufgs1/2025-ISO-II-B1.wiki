@@ -86,10 +86,10 @@ En esta fase se generaron los métodos y clases de los diagramas en Eclipse apli
 ###  Diagrama de Clases de Implementación
 
 ####  Aplicación Cliente:
-![clienteimple](https://github.com/user-attachments/assets/4db90f2f-8cf0-4eb0-b430-5f7eef180bc2)
+<img width="205" height="166" alt="clienteImpl1" src="https://github.com/user-attachments/assets/dd1e33d8-c426-40ca-8a26-24e9f36308f7" />
 
 ####  Aplicación Servidor:
-![servidorimple](https://github.com/user-attachments/assets/0b6ae3c5-4f3d-4cfc-8a75-e4c2f816c0b2)
+<img width="194" height="115" alt="serverImpl1" src="https://github.com/user-attachments/assets/3b22d1af-502d-4e2c-835d-68cb49043d18" />
 
 ---
 
@@ -116,12 +116,14 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 ####  Aplicación Cliente:
 Todas las pruebas se ejecutaron con éxito:
 
-![clientetest](https://github.com/user-attachments/assets/9593dbde-3d00-4bb3-84aa-b0ebef893c45)
+<img width="228" height="128" alt="ClienteTes1" src="https://github.com/user-attachments/assets/6861d7fd-61f1-4d79-bc11-26811ae638a0" />
+
 
 ####  Aplicación Servidor:
 Todas las pruebas se ejecutaron con éxito:
 
-![servidortest](https://github.com/user-attachments/assets/9e1658c7-a411-4907-b246-344db27e9179)
+<img width="185" height="97" alt="ServerTest1" src="https://github.com/user-attachments/assets/06e84f9c-e2e8-44d3-89a2-8d08c3effd18" />
+
 
 ---
 
@@ -139,8 +141,4 @@ Todas las pruebas se ejecutaron con éxito:
 **💰 Coste Total:** 970 €  
 **📅 Duración:** 1 día y 3 horas
 
----
 
-##  Conclusión
-
-Al finalizar la Iteración 1, el sistema cuenta con un módulo de autenticación SSO completamente funcional, probado e integrado tanto en el cliente como en el servidor. Esta funcionalidad es crítica para garantizar la seguridad del sistema y permite avanzar hacia las siguientes iteraciones de la Fase de Elaboración.
