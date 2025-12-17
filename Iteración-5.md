@@ -28,7 +28,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en el archivo `.vpp`:
 
 ###  Análisis Textual del Caso de Uso
 
-El análisis textual describe los flujos principales y alternativos del caso de uso CDU6 - Realizar búsquedas filtradas
+El análisis textual describe los flujos principales y alternativos del caso de uso CDU5 - Realizar búsquedas filtradas
 
 <img width="1175" height="196" alt="Captura" src="https://github.com/user-attachments/assets/14dcf9d9-abbe-4d94-a2c8-6280183a6e78" />
 
