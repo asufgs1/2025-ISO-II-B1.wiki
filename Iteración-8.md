@@ -58,7 +58,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 
 ####  Aplicación Cliente:
 
-<img width="1601" height="506" alt="Captura" src="https://github.com/user-attachments/assets/9d02ec39-f700-4789-8cfc-3dd65c5f5469" />
+<img width="1213" height="360" alt="Captura" src="https://github.com/user-attachments/assets/f79693b2-f314-417b-a20e-3468a8ee83a1" />
 
 ---
 
