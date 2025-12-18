@@ -138,10 +138,10 @@ Todas las pruebas se ejecutaron con éxito:
 | Fase | Responsables | Estado | Observaciones |
 |-------|------------|--------|--------------|
 |Requisitos | Chorouk | ✅ Completado | Análisis textual|
-|Análisis |  Chorouk | ✅ Completado | Diagramas de clases de análisis|
-|Diseño |  Chorouk | ✅ Completado | Diagramas de clases y secuencia|
-|Implementación | Victor | ✅ Completado | Ingeniería directa aplicada|
-|Pruebas | Adrián | ✅ Completado | Pruebas unitarias superadas|
+|Análisis |  Chorouk | ✅ Completado | Diagramas de clases de análisis creados|
+|Diseño |  Chorouk | ✅ Completado | Diagramas de clases y secuencia de diseño finalizados|
+|Implementación | Victor | ✅ Completado |Ingeniería directa aplicada, código generado|
+|Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas|
 
 **⏱️ Horas Totales:** 25 h
 
