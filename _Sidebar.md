@@ -4,6 +4,7 @@
 * [📝 Actas de Reunión](https://github.com/asufgs1/2025-ISO-II-B1/wiki/Actas%E2%80%90de%E2%80%90Reunion)
 * [📦 Archivos](Archivos)
 * [📊 Historia del Proyecto](Historia-del-Proyecto)
+* [🗂️ Gestión de Configuración](Gestión-de-Configuración)
 * [📈 Gestión de Calidad ](Gestión-de-Calidad)
 
 ### 🔄 Iteraciones
