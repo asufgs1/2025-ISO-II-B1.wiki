@@ -1,4 +1,4 @@
-# **ITERACIÓN 10 – CDU18: GESTIÓN DE USUARIOS **
+# ITERACIÓN 10 : GESTIÓN DE USUARIOS 
 
 ## 📌 **¿Qué se ha realizado en la Iteración 10?**
 
