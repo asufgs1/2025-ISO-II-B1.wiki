@@ -117,9 +117,9 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 |-------|------------|--------|--------------|
 |Requisitos |  Chorouk | ✅ Completado | Análisis textual del caso de uso|
 |Análisis |  Chorouk | ✅ Completado | Diagramas de clases de análisis creados|
-|Diseño | Chorouk | ✅ Completado | Diagramas de clases y |secuencia de diseño finalizados|
-|Implementación |  Victor | ✅ Completado | Ingeniería directa aplicada, código con AOP|
-|Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias e integración pasadas|
+|Diseño | Chorouk | ✅ Completado | Diagramas de clases y secuencia de diseño finalizados|
+|Implementación |  Victor | ✅ Completado | Ingeniería directa aplicada, código generado|
+|Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas|
 
 
 **⏱️ Horas Totales:** 17 h
