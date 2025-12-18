@@ -6,6 +6,7 @@
 * [📊 Historia del Proyecto](Historia-del-Proyecto)
 * [🗂️ Gestión de Configuración](Gestión-de-Configuración)
 * [📈 Gestión de Calidad ](Gestión-de-Calidad)
+* [✔️ Autoevaluación Personal](Autoevaluación-y-Opinión-Personal)
 
 ### 🔄 Iteraciones
 
