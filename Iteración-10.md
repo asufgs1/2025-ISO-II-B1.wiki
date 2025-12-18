@@ -51,6 +51,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 ## **Diseño**
 
 **👤 Realizado por:** chorouk
+
 Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` del servidor:
 
 ### **Vista Estática - Diagrama de Clases de Diseño**
