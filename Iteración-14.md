@@ -77,6 +77,8 @@ En esta fase se generaron los métodos y clases de los diagramas en Eclipse apli
 ###  Diagrama de Clases de Implementación
 
 ####  Aplicación Servidor:
+<img width="381" height="406" alt="image" src="https://github.com/user-attachments/assets/d0a6d362-c550-499a-bdfe-6606aa417ea5" />
+
 
 
 ---
@@ -103,7 +105,8 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 
 ####  Aplicación Servidor:
 
-Todas las pruebas se ejecutaron con éxito:
+<img width="423" height="315" alt="image" src="https://github.com/user-attachments/assets/6624a8aa-4ee0-4cb6-8ffc-791668f2e121" />
+
 
 ---
 
