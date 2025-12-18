@@ -1,4 +1,4 @@
-# ITERACIÓN 10 : GESTIÓN DE USUARIOS 
+# ITERACIÓN 10 
 
 ## 📌 **¿Qué se ha realizado en la Iteración 10?**
 
