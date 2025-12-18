@@ -87,8 +87,8 @@ En esta fase se generaron los métodos y clases de los diagramas en Eclipse apli
 
 El código está disponible en la siguiente rama:
 
-**📂 Aplicación Servidor:**  
-- **Rama:** [`ServidorComponente08`](https://github.com/asufgs1/2025-ISO-II-B1/tree/ServidorComponente08/src/Servidor/Componente08)
+** Aplicación Servidor:**  
+- **Rama:** [`ServidorComponente04`](https://github.com/asufgs1/2025-ISO-II-B1/tree/ServidorComponente04/src/Servidor/Componente04)
 
 
 ---
