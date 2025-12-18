@@ -1,4 +1,4 @@
-# ITERACIÓN 10 
+# ITERACIÓN 10 - Elaboración
 
 ## 📌 **¿Qué se ha realizado en la Iteración 10?**
 
