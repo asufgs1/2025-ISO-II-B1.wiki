@@ -99,6 +99,7 @@ El código está disponible en la siguiente rama:
 ## **Pruebas**
 
 **👤 Realizado por:** Adrián 
+
 En esta fase se probó el código implementado utilizando pruebas unitarias con **JUnit** y pruebas de integración con **Spring Boot Test**.
 
 ### **✅ Resultados de las Pruebas**
