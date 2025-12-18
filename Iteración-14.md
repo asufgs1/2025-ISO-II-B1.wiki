@@ -50,6 +50,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 ##  Diseño
 
 **👤 Realizado por:** chorouk
+
 Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp del servidor:
 
 ###  Vista Estática - Diagrama de Clases de Diseño
@@ -123,7 +124,5 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 
 
 **⏱️ Horas Totales:** 17 h
-
 **💰 Coste Total:** 760 €
-
 **📅 Duración:** 1 día y 2 horas
