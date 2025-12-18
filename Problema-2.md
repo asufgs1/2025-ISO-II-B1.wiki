@@ -142,7 +142,7 @@ Se identificaron las siguientes variables relevantes para las pruebas:
 
 ###  Técnicas Aplicadas:
 * ** Clases de Equivalencia**: Partición del dominio en grupos representativos
-* ** Valores Límite**: Valores en los bordes de las particiones
+* ** Valores de Prueba**: Valores en los bordes de las particiones
 * ** Conjetura de Errores**: Valores anómalos que podrían causar fallos
 
 ---
