@@ -125,8 +125,8 @@ Todas las pruebas se ejecutaron con éxito:
 | Implementación | Victor | ✅ Completado | Ingeniería directa aplicada, código generado |
 | Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas |
 
-**⏱️ Horas Totales:** 18 h  
-**💰 Coste Total:** 820 €  
-**📅 Duración:** 1 día y 4 horas
+**⏱️ Horas Totales:** 16 h  
+**💰 Coste Total:** 740 €  
+**📅 Duración:** 1 día y 1 horas
 
 
