@@ -1,4 +1,4 @@
-# 🎫 Problema 2: Sistema de Tarifas Aéreas
+# 🎫 Sistema de Tarifas Aéreas
 
 ## 📋 Enunciado
 
