@@ -122,6 +122,5 @@ Todas las pruebas se ejecutaron con éxito:
 **⏱️ Horas Totales:** 19 h  
 **💰 Coste Total:** 850 €  
 **📅 Duración:** 1 día y 3 horas  
-**🔧 Tipo:** Servidor  
-**🎯 RF Asociado:** RF18  
+ 
 
