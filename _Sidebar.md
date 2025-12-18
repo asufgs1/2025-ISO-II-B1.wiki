@@ -33,3 +33,8 @@
 * [Iteración 16](Iteración-16)
 * [Iteración 17](Iteración-17)
 * [Iteración 18](Iteración-18)
+
+### Problemas y Repositorios
+* [Problema 1](Problema-1)
+* [Problema 2](Problema-2)
+* [Problema 3](Problema-3)
