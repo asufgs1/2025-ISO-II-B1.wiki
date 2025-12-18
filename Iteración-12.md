@@ -1,6 +1,6 @@
 # 🔄 Iteración 12 – Construcción
 
-## 📌 ¿Qué se ha realizado en la Iteración 11?
+## 📌 ¿Qué se ha realizado en la Iteración 12?
 
 El Requisito Funcional 20 (RF20) ha sido mapeado al Caso de Uso 20 (CDU20), definido en la Iteración 0. Este caso de uso se considera de tipo servidor, por lo que no se implementará en la Aplicación Cliente, únicamente en la Aplicación Servidor.
 
