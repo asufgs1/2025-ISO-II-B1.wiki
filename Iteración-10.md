@@ -23,6 +23,7 @@ Esta iteración forma parte de la **Fase de Construcción** y se centra en desar
 ## **Requisitos**
 
 **👤 Realizado por:**  Chorouk  
+
 Esta fase incluye el desarrollo de las siguientes tareas en el archivo `.vpp`:
 
 ### **Análisis Textual del Caso de Uso**
@@ -37,6 +38,7 @@ El análisis textual describe los flujos principales y alternativos del caso de 
 ## **Análisis**
 
 **👤 Realizado por:** Chorouk  
+
 Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` del servidor:
 
 ### **Vista Estática - Diagrama de Clases de Análisis**
