@@ -6,7 +6,7 @@ El Requisito Funcional 8 (RF08) ha sido mapeado al Caso de Uso 8 (CDU8), definid
 
 **RF08:** El sistema debe gestionar el historial de préstamos de cada usuario.
 
-Dado que esta iteración forma parte de la **Fase de Elaboración**, se centra en desarrollar uno de los casos de uso más críticos del sistema. La posibilidad del usuario de ver el historial de prestamos
+Este iteración desarrolla un requisito de la **Fase de Construcción** la cual desarrolla requisitos y funcionalidades para mejorar la gestión de la biblioteca y la experiencia del usuario, en este caso, dejando al usuario ver el historial de prestamos realizados
 
 ---
 
