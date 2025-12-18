@@ -124,5 +124,7 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 
 
 **⏱️ Horas Totales:** 17 h
+
 **💰 Coste Total:** 760 €
+
 **📅 Duración:** 1 día y 2 horas
