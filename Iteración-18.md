@@ -80,7 +80,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos `.vpp` 
 
 ##  Implementación
 
-**👤 Realizado por:** Victor y Sergio
+**👤 Realizado por:** Victor y Sergey
 
 En esta fase se generaron los métodos y clases de los diagramas en Eclipse aplicando **Ingeniería Directa (Forward Engineering)**.
 
@@ -133,7 +133,7 @@ Todas las pruebas se ejecutaron con éxito:
 | Requisitos | Arturo | ✅ Completado | Análisis textual |
 | Análisis | Arturo | ✅ Completado | Diagramas de clases de análisis creados |
 | Diseño | Arturo | ✅ Completado | Diagramas de clases y secuencia de diseño finalizados |
-| Implementación | Victor y Sergio| ✅ Completado | Ingeniería directa aplicada, código generado |
+| Implementación | Victor y Sergey| ✅ Completado | Ingeniería directa aplicada, código generado |
 | Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas |
 
 **⏱️ Horas Totales:** 12 h  
