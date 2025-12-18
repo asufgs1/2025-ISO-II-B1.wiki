@@ -36,6 +36,8 @@
 * [Iteración 18](Iteración-18)
 
 ### Autoevaluación
+* [Diario del proyecto](Diario-del-proyecto)
+* [Autoevaluación grupal](Autoevaluación-grupal)
 * [Autoevaluación personal](Autoevaluación-y-Opinion-personal)
 
 ### Problemas y Repositorios
