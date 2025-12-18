@@ -36,7 +36,7 @@
 * [Iteración 18](Iteración-18)
 
 ### Autoevaluación
-*[Autoevaluación personal](Autoevaluación-y-Opinion-personal)
+* [Autoevaluación personal](Autoevaluación-y-Opinion-personal)
 
 ### Problemas y Repositorios
 * [Problema 1](Problema-1)
