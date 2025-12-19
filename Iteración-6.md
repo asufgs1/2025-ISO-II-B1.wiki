@@ -93,7 +93,7 @@ Todas las pruebas se ejecutaron con éxito:
 
 ---
 
-## 📊 Resumen de la Iteración 3
+## 📊 Resumen de la Iteración 6
 
 | Fase | Responsables | Estado | Observaciones |
 |-------|------------|--------|--------------|
