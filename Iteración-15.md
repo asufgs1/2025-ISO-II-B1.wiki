@@ -8,6 +8,12 @@ Este iteración desarrolla un requisito de la Fase de Construcción la cual desa
 
 
 ## 📑 Índice
+1. [Requisitos](#requisitos)
+2. [Análisis](#análisis)
+3. [Diseño](#diseño)
+4. [Implementación](#implementación)
+5. [Pruebas](#pruebas)
+
 
 ## Requisitos
 👤 Realizado por: Adrián
