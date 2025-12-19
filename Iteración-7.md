@@ -88,10 +88,7 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 ####  Aplicación Servidor:
 Todas las pruebas se ejecutaron con éxito:
 
-
-
-
-
+<img width="359" height="226" alt="image" src="https://github.com/user-attachments/assets/11505b7a-f082-48c8-a3ce-7f3d384f9cb3" />
 
 ---
 
