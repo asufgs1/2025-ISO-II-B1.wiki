@@ -28,7 +28,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp de
 
 Vista Estática - Diagrama de Clases de Análisis
 
-Aplicación Cliente:
+Aplicación Servidor:
 
 <img width="1150" height="532" alt="image" src="https://github.com/user-attachments/assets/ee5b21b9-1d46-40a4-af36-72acd7809713" />
 
@@ -41,7 +41,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp de
 
 Vista Estática - Diagrama de Clases de Diseño
 
-Aplicación Cliente:
+Aplicación Servidor:
 
 <img width="1727" height="569" alt="image" src="https://github.com/user-attachments/assets/54a273ca-32fe-4e61-abee-bbbae08ae6cb" />
 
@@ -49,7 +49,7 @@ Aplicación Cliente:
 
 Vista Dinámica - Diagrama de Secuencia de Diseño
 
-Aplicación Cliente:
+Aplicación Servidor:
 
 <img width="1485" height="578" alt="image" src="https://github.com/user-attachments/assets/501f5272-dc8a-4cdd-81bc-895dbfd0aa75" />
 
