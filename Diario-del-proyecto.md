@@ -64,6 +64,30 @@ No obstante, con el fin de mantener la coherencia con los roles definidos en la 
 
 Como consecuencia de esta decisión, la autoría de los commits no coincide con la autoría funcional de la iteración. Esta discrepancia se encuentra documentada en las issues y la wiki del proyecto, donde se identifica al responsable principal de cada iteración, garantizando la trazabilidad del trabajo realizado.
 
+**Responsables de las iteraciones:**
+
+| Iteración | Responsable |
+|----------|-----------|
+| Iteración 1 | Imane El Harradji Aoury |
+| Iteración 2 | Chorouk Chemmari |
+| Iteración 3 | Adrián Díaz-Plaza Remesal |
+| Iteración 4 | Víctor Cerrillo Arévalo |
+| Iteración 5 | Arturo González Rojas |
+| Iteración 6 | Sergey Ghukasyan Poghosyan |
+| Iteración 7 | Sergey Ghukasyan Poghosyan |
+| Iteración 8 | Arturo González Rojas |
+| Iteración 9 | Imane El Harradji Aoury |
+| Iteración 10 | Chorouk Chemmari |
+| Iteración 11 | Adrián Díaz-Plaza Remesal |
+| Iteración 12 | Víctor Cerrillo Arévalo |
+| Iteración 13 | Adrián Díaz-Plaza Remesal |
+| Iteración 14  | Chorouk Chemmari |
+| Iteración 15 | Sergey Ghukasyan Poghosyan |
+| Iteración 16 | Víctor Cerrillo Arévalo |
+| Iteración 17 | Imane El Harradji Aoury |
+| Iteración 18 | Arturo González Rojas |
+
+
 ---
 
 # 4. Fechas límite, reuniones y trabajo en fines de semana
