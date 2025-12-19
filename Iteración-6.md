@@ -7,6 +7,12 @@ RF06: El sistema debe permitir la reserva y renovación de préstamos de materia
 Dado que esta iteración forma parte de la Fase de Elaboración, se centra en desarrollar uno de los casos de uso más críticos del sistema. La autenticación mediante SSO es esencial para el acceso seguro al sistema de gestión bibliotecaria.
 
 ## 📑 Índice
+1. [Requisitos](#requisitos)
+2. [Análisis](#análisis)
+3. [Diseño](#diseño)
+4. [Implementación](#implementación)
+5. [Pruebas](#pruebas)
+
 
 ## Requisitos
 👤 Realizado por: Adrián
