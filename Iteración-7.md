@@ -28,7 +28,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp de
 
 Vista Estática - Diagrama de Clases de Análisis
 
-Aplicación Cliente:
+Aplicación Servidor:
 
 <img width="1075" height="516" alt="image" src="https://github.com/user-attachments/assets/4d63d9c8-a4dd-4095-85fe-bd01dd63d0ba" />
 
@@ -41,7 +41,7 @@ Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp de
 
 Vista Estática - Diagrama de Clases de Diseño
 
-Aplicación Cliente:
+Aplicación Servidor:
 
 <img width="1667" height="532" alt="image" src="https://github.com/user-attachments/assets/5f10f85c-5d3d-482a-abbd-8210ea0d90b9" />
 
@@ -49,7 +49,7 @@ Aplicación Cliente:
 
 Vista Dinámica - Diagrama de Secuencia de Diseño
 
-Aplicación Cliente:
+Aplicación Servidor:
 
 <img width="1564" height="565" alt="image" src="https://github.com/user-attachments/assets/7907c6b0-6763-46d8-a5e4-e26e92b17305" />
 
@@ -73,7 +73,7 @@ Aplicación Servidor:
 El código está disponible en las siguientes ramas:
 
 **Aplicación Cliente:**
-- Rama: [Componente 06](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente03/src/Cliente/Componente07)
+- Rama: [Componente 07](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente03/src/Cliente/Componente07)
 
 ---
 
