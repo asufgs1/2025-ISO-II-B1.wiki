@@ -1,5 +1,5 @@
-# 🔄 Iteración 1 – Elaboración
-## 📌 ¿Qué se ha realizado en la Iteración 1?
+# 🔄 Iteración 6 – Elaboración
+## 📌 ¿Qué se ha realizado en la Iteración 6?
 El Requisito Funcional 6 (RF06) ha sido mapeado al Caso de Uso 1 (CDU6), definido en la Iteración 6. 
 
 RF06: El sistema debe permitir la reserva y renovación de préstamos de materiales bibliográficos.
