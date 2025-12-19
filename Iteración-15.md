@@ -55,6 +55,59 @@ Aplicación Cliente:
 
 ---
 
+## Implementación
+👤 Realizado por: Victor
+
+En esta fase se generaron los métodos y clases definidos en los diagramas de diseño aplicando Ingeniería Directa (Forward Engineering) en el entorno de desarrollo Eclipse.
+
+Diagrama de Clases de Implementación
+Aplicación Servidor:
+
+<img width="302" height="314" alt="image" src="https://github.com/user-attachments/assets/b1703453-9104-4ade-9aab-cdaf651837ca" />
+
+---
+
+## Código Generado
+
+El código está disponible en las siguientes ramas:
+
+**Aplicación Cliente:**
+- Rama: [Componente 15](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente03/src/Cliente/Componente15)
+
+---
+
+##  Pruebas
+
+**👤 Realizado por:** Adrián
+
+En esta fase se probó el código implementado utilizando pruebas unitarias con **JUnit**.
+
+### ✅ Resultados de las Pruebas
+
+####  Aplicación Servidor:
+Todas las pruebas se ejecutaron con éxito:
+
+
+
+
+
+
+---
+
+## 📊 Resumen de la Iteración 15
+
+| Fase | Responsables | Estado | Observaciones |
+|-------|------------|--------|--------------|
+| Requisitos | Imane | ✅ Completado | Análisis textual |
+| Análisis | Imane | ✅ Completado | Diagramas de clases de análisis creados |
+| Diseño | Imane | ✅ Completado | Diagramas de clases y secuencia de diseño finalizados |
+| Implementación | Victor | ✅ Completado | Ingeniería directa aplicada, código generado |
+| Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas |
+
+**⏱️ Horas Totales:** 19 h  
+**💰 Coste Total:** 850 €  
+**📅 Duración:** 1 día y 3 horas
+
 
 
 
