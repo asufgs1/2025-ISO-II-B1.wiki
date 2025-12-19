@@ -1,5 +1,13 @@
 # 🎫 Sistema de Tarifas Aéreas
 
+---
+## 🔗 Repositorio del Proyecto
+
+**Testing completo disponible en:**  
+👉 **[ISO2-2025-GrupoB01-Testing-P2](https://github.com/imane-hrd/ISO2-2025-GrupoB01-Testing-P2)**
+
+---
+
 ## 📋 Enunciado
 
 Se requiere implementar y probar un sistema de cálculo de tarifas aéreas que aplica diferentes descuentos según las características del pasajero y las condiciones del vuelo. El sistema debe evaluar múltiples criterios como edad, ingresos, tipo de clase, destino y situación personal para asignar la tarifa más apropiada.
@@ -354,12 +362,6 @@ La estructura **if-else if** con condiciones compuestas condiciona el diseño:
 
 > **Conclusión**: Una arquitectura bien diseñada permite alta cobertura con casos razonables. **Pairwise ofrece el mejor ROI**.
 
----
-
-## 🔗 Repositorio del Proyecto
-
-**Testing completo disponible en:**  
-👉 **[ISO2-2025-GrupoB01-Testing-P2](https://github.com/imane-hrd/ISO2-2025-GrupoB01-Testing-P2)**
 
 ---
 
