@@ -61,7 +61,7 @@ Aplicación Cliente:
 En esta fase se generaron los métodos y clases definidos en los diagramas de diseño correspondientes al Grupo Funcional GF2 – Integración con sistemas de gestión académica, aplicando Ingeniería Directa (Forward Engineering) en el entorno de desarrollo Eclipse.
 
 Diagrama de Clases de Implementación
-Aplicación Servidor:
+Aplicación Cliente:
 
 <img width="313" height="230" alt="image" src="https://github.com/user-attachments/assets/3c04e4c0-00b1-410e-b293-cea9f414adab" />
 
@@ -85,7 +85,7 @@ En esta fase se probó el código implementado utilizando pruebas unitarias con 
 
 ### ✅ Resultados de las Pruebas
 
-####  Aplicación Servidor:
+####  Aplicación Cliente:
 Todas las pruebas se ejecutaron con éxito:
 
 <img width="359" height="226" alt="image" src="https://github.com/user-attachments/assets/11505b7a-f082-48c8-a3ce-7f3d384f9cb3" />
