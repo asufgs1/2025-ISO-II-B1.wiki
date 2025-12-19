@@ -7,3 +7,11 @@ RF06: El sistema debe permitir la reserva y renovación de préstamos de materia
 Dado que esta iteración forma parte de la Fase de Elaboración, se centra en desarrollar uno de los casos de uso más críticos del sistema. La autenticación mediante SSO es esencial para el acceso seguro al sistema de gestión bibliotecaria.
 
 ## 📑 Índice
+
+## Requisitos
+👤 Realizado por: Adrián
+
+Esta fase incluye el desarrollo de las siguientes tareas en el archivo .vpp:
+
+Análisis Textual del Caso de Uso
+El análisis textual describe los flujos principales y alternativos del caso de uso CDU6 - Reserva y Renovación de prestamos materiales bilbiográficos.
