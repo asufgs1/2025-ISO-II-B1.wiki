@@ -1,10 +1,11 @@
-# 🔄 Iteración 7 – Elaboración
+# 🔄 Iteración 7 – Construcción
 ## 📌 ¿Qué se ha realizado en la Iteración 7?
 El Requisito Funcional 7 (RF07) ha sido mapeado al Caso de Uso 7(CDU7), definido en la Iteración 7. 
 
 RF07: El sistema debe permitir el acceso a recursos electrónicos (bases de datos, e- books).
 
-Dado que esta iteración forma parte de la Fase de Elaboración, se centra en desarrollar uno de los casos de uso más críticos del sistema. La autenticación mediante SSO es esencial para el acceso seguro al sistema de gestión bibliotecaria.
+Este iteración desarrolla un requisito de la Fase de Construcción la cual desarrolla requisitos y funcionalidades para mejorar la gestión de la biblioteca y la experiencia del usuario, en este caso, dejando al usuario ver el historial de prestamos realizados
+
 
 ## 📑 Índice
 
