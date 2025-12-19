@@ -70,8 +70,8 @@ Aplicación Servidor:
 
 El código está disponible en las siguientes ramas:
 
-**Aplicación Servidor:**
-- Rama: 
+**Aplicación Cliente:**
+- Rama: [Componente 06](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente03/src/Cliente/Componente06)
 
 ---
 
