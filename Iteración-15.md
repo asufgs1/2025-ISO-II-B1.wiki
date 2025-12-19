@@ -53,4 +53,9 @@ Aplicación Cliente:
 
 <img width="1485" height="578" alt="image" src="https://github.com/user-attachments/assets/501f5272-dc8a-4cdd-81bc-895dbfd0aa75" />
 
+---
+
+
+
+
 
