@@ -4,7 +4,7 @@
 | Documento | Enlace |
 |-----------|--------|
 | Trabajo Teórico — Parte 1 | **[Ver PDF](https://github.com/asufgs1/2025-ISO-II-B1/blob/Documentaci%C3%B3n/ISOFT2-25-26-ET.01-3B1.pdf)** |
-| Trabajo Teórico — Parte 2 | **[Ver PDF](https://github.com/asufgs1/2025-ISO-II-B1/blob/Documentaci%C3%B3n/doc/Trabajos%20Teoricos/TrabajoTeorico2.pdf)** |
+| Trabajo Teórico — Parte 2 | **[Ver PDF](https://github.com/asufgs1/2025-ISO-II-B1/blob/Documentaci%C3%B3n/doc/Trabajos%20Teoricos/TrabajoTeorico1.pdf)** |
 
 ---
 
