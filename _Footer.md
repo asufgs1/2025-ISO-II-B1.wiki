@@ -1,1 +1,0 @@
-📌 ¿Qué se ha realizado en la Iteración 1?
