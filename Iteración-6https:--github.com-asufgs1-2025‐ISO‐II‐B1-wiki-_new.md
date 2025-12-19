@@ -14,5 +14,6 @@ Esta fase incluye el desarrollo de las siguientes tareas en el archivo .vpp:
 
 Análisis Textual del Caso de Uso
 El análisis textual describe los flujos principales y alternativos del caso de uso CDU6 - Reserva y Renovación de materiales bibliográficos.
+
 <img width="1886" height="639" alt="image" src="https://github.com/user-attachments/assets/6c42bad6-d887-44ce-8f38-ea2a4272e516" />
 
