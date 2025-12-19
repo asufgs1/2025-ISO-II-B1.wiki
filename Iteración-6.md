@@ -18,6 +18,8 @@ El análisis textual describe los flujos principales y alternativos del caso de 
 
 <img width="1885" height="646" alt="image" src="https://github.com/user-attachments/assets/70e593db-72b7-414c-aba2-869f75e04cdd" />
 
+---
+
 ## Análisis
 👤 Realizado por: Adrián
 
