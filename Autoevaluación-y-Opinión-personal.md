@@ -47,4 +47,16 @@ La carga de trabajo es elevada, y en algunos momentos, difícil de compaginar co
 ### Consejos para futuros estudiantes:
 Como consejo a los estudiantes de próximos cursos, recomendaría no caer en la tentación de asumir más responsabilidades de las razonables cuando el proyecto se atasca. Es preferible buscar desde el inicio una implicación equilibrada entre todos los miembros, comunicar los problemas a tiempo y buscar soluciones conjuntas antes de que la situación se vuelva crítica. Aprender a poner límites y proteger el bienestar personal es una parte fundamental del aprendizaje que ofrece esta asignatura.  
 
+## AUTOEVALUACIÓN CHOROUK
 
+### Autoevaluación personal:
+Al principio hemos encontrado deficultades, porque no entregaban las iteraciones a tiempo, además este tipo de trabajo era algo innovador para nosotros y no teniamos mucha experiencia con el git. El proyecto se me ha hecho complicado porque es la primera que trabajo con algo así pero con la ayuda de los profesores.
+Después del primer mes ya nos acostumbramos al ritmo del trabajo y más o menos ya sabíamos por donde avanzar.
+Nota: 8/10 
+
+
+
+### Evaluación asignatura:
+ Esta asignatura, y en particular el laboratorio, simula de forma bastante fiel un contexto real de trabajo dentro del ámbito de la ingeniería del software. A lo largo del proyecto se tratan no solo contenidos técnicos, sino también aspectos fundamentales como la planificación de tareas, la cooperación entre los miembros del equipo y la toma de decisiones en momentos de presión.
+
+El volumen de trabajo es alto y, en ciertos periodos, resulta complicado equilibrarlo con el resto de asignaturas del cuatrimestre. No obstante, la experiencia y los conocimientos adquiridos compensan el esfuerzo realizado. Gracias a este proyecto he podido entender mejor cómo se desarrollan proyectos de gran complejidad, la relevancia de seguir metodologías bien estructuradas y la necesidad de mantener una coordinación constante para cumplir los objetivos establecidos.
