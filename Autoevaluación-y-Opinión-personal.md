@@ -60,3 +60,19 @@ Nota: 8/10
  Esta asignatura, y en particular el laboratorio, simula de forma bastante fiel un contexto real de trabajo dentro del ámbito de la ingeniería del software. A lo largo del proyecto se tratan no solo contenidos técnicos, sino también aspectos fundamentales como la planificación de tareas, la cooperación entre los miembros del equipo y la toma de decisiones en momentos de presión.
 
 El volumen de trabajo es alto y, en ciertos periodos, resulta complicado equilibrarlo con el resto de asignaturas del cuatrimestre. No obstante, la experiencia y los conocimientos adquiridos compensan el esfuerzo realizado. Gracias a este proyecto he podido entender mejor cómo se desarrollan proyectos de gran complejidad, la relevancia de seguir metodologías bien estructuradas y la necesidad de mantener una coordinación constante para cumplir los objetivos establecidos.
+
+
+
+## AUTOEVALUACIÓN SERGEY
+### Autoevaluación personal:
+En mi opinión, mi contribución merecería alrededor de un 6. Considero que algunos de mis compañeros han contribuido más que yo y lo agradezco. No obstante, he aprendido a usar nuevas tecnologías y a usar GitHub casi al completo, cosa que no he hecho antes. El trabajo me ha parecido medianamente sencillo pero largo y la constante presión de fechas de entrega y etc ha resultado a veces abrumador.
+
+
+
+### Evaluación asignatura:
+Agradezco que la asignatura use mucho GitHub ya que es una herramienta que se utiliza todo el rato en el mundo laboral. El tema de la entrega de preguntas al final de cada temario te asegura que te enteres del contenido de los temas y el diseño de diagramas en Visual Paradigm no es una novedad ya que lo hemos usado en anteriores cursos pero ayuda a recordar el uso de la herramienta.
+
+
+
+### Consejos para futuros estudiantes:
+Para los futuros estudiantes recomiendo informarse y coger ideas de los otros repositorios antes de empezar y seguir un calendario, ya que si el trabajo se acumula, puede que el resultado sea mucho menos elaborado.
