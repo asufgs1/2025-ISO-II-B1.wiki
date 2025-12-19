@@ -1,6 +1,6 @@
 # 🔄 Iteración 7 – Elaboración
 ## 📌 ¿Qué se ha realizado en la Iteración 7?
-El Requisito Funcional 7 (RF07) ha sido mapeado al Caso de Uso (CDU7), definido en la Iteración 7. 
+El Requisito Funcional 7 (RF07) ha sido mapeado al Caso de Uso 7(CDU7), definido en la Iteración 7. 
 
 RF07: El sistema debe permitir el acceso a recursos electrónicos (bases de datos, e- books).
 
