@@ -72,7 +72,7 @@ Aplicación Servidor:
 El código está disponible en las siguientes ramas:
 
 **Aplicación Cliente:**
-- Rama: [Componente 15](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente03/src/Cliente/Componente15)
+- Rama: [Componente 15](https://github.com/asufgs1/2025-ISO-II-B1/tree/ServidorComponente08/src/Servidor/Componente09)
 
 ---
 
