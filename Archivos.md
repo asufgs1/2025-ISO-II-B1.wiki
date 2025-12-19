@@ -17,5 +17,5 @@
 ### Por Componente
 | Componente | Descripción | Enlace |
 |------------|-------------|--------|
-| 🖥️ Cliente | Diagramas de la aplicación cliente | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Cliente)** |
-| ⚙️ Servidor | Diagramas del servidor y backend | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Servidor)** |
+| 🖥️ Cliente | Diagramas organizados por requisito. Cada requisito contiene sus diagramas UML correspondientes | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Cliente)** |
+| ⚙️ Servidor | Diagramas organizados por requisito. Cada requisito contiene sus diagramas UML correspondientes | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Servidor)** |
