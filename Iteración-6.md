@@ -41,6 +41,7 @@ Aplicación Cliente:
 <img width="1738" height="601" alt="image" src="https://github.com/user-attachments/assets/4e1ac731-7412-45fb-8fe5-028a08945dbe" />
 
 Vista Dinámica - Diagrama de Secuencia de Diseño
+
 Aplicación Cliente:
 
 <img width="1549" height="596" alt="image" src="https://github.com/user-attachments/assets/c34d8313-56b2-4b40-b6ee-0a04b1471a88" />
