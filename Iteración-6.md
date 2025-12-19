@@ -60,7 +60,7 @@ Aplicación Cliente:
 En esta fase se generaron los métodos y clases definidos en los diagramas de diseño aplicando Ingeniería Directa (Forward Engineering) en el entorno de desarrollo Eclipse.
 
 Diagrama de Clases de Implementación
-Aplicación Servidor:
+Aplicación Cliente:
 
 <img width="325" height="345" alt="image" src="https://github.com/user-attachments/assets/0e28f97d-8a0d-4fef-8a42-ef9325e2994f" />
 
