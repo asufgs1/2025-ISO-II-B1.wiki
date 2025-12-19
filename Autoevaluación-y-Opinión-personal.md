@@ -8,7 +8,7 @@ En mi opinión, creo que soy merecedor de un 5-6, pues considero que mi trabajo 
 
 La verdad, por fin una asignatura que te enseña a usar GitHub, no es lo idóneo para mi, pues quiero usar directamente Git desde la terminal, y aquí he estado todo el rato con una terminal, pero lo bueno es que ahora ya se usarlo, así que algo es algo, pero esta vez ese algo es mucho, la verdad, desconocía mas del 90% de las funciones, así que por ese lado, bien, también es bastante útil e interesante la parte teórica, así que todo esta bien. O me gustaría decir eso, por que la carga de trabajo y presión que he sentido a lo largo del curso es increíble, y esta asignatura tiene parte de culpa. Si no era el laboratorio, era el trabajo teórico, y si no, pues eran las preguntas de teoría. Pero también puede ser culpa miá por elegir siete asignaturas este cuatrimestre, así que podría ser algo mas personal
 
-### Consejos a futuro:
+### Consejos para futuros estudiantes:
 
 Toma la iniciativa, por que si tu no lo haces, nadie lo hará.
 
@@ -21,6 +21,30 @@ No creo que me merezca mas de un 5, he colaborado y he hecho parte de lo que era
 ### Evaluación asignatura: 
 La verdad es que la asignatura y el trabajo no están del todo mal, el temario es interesante y agradezco que se de una visión de un trabajo en el cual se puede apreciar que todo esto que hemos estado aprendiendo, es un reflejo de lo que algún día acabaremos haciendo en nuestros trabajos. Pero he decir que me resulta difícil manejar un trabajo de esta densidad. Ya no solo por el contenido, sino el tener que estar día a día buscando un balance entre el resto de asignaturas y este proyecto. No creo que deba hacerse ninguna cambio a este pues creo que gran parte de mis problemas con este son de origen personal mas que de un propio fallo en la propuesta de este. Si considero que gracias a este toda la parte del testing con maven la he llegado a entender mejor, además de tener una nueva vista mas profesional en cuanto al desarrollo de productos software el cual es muy necesario para el futuro, por otra parte dudo bastante haber aprendido lo necesario del manejo de github pues aun hay cosas en las que tengo dudas y he evitado bastante la interacción con esta plataforma a lo largo del desarrollo por lo que dudo haber aprendido mucho en este apartado del trabajo.
 
-### Consejos a futuro:
+### Consejos para futuros estudiantes:
 
 Los consejos que le daría a alguien tras haber desarrollado este proyecto serian que no se empiece tarde el desarrollo ya sea general o de alguna de las partes, poner y respetar fechas limite y intentad mantener un ambiente amigable entre compañeros lo cual en mi opinión facilitara mucho el desarrollo de este.
+
+
+## AUTOEVALUACIÓN ADRIÁN
+
+### Autoevaluación personal:
+Al principio del proyecto, mi implicación fue similar a la del resto del equipo, en un contexto general de falta de claridad sobre los objetivos del laboratorio y dificultades de coordinación y comunicación evidentes. Durante esta fase, el avance fue limitado y el grupo estuvo bloqueado durante varias semanas, situación de la que también formé parte y cuya responsabilidad fue compartida. 
+
+Durante el último mes, ante una situación ya crítica, el riesgo real de no llegar a la entrega y el retraso acumulado con respecto a la planificación original, decidí asumir una implicación claramente superior. A partir de ese momento tomé la iniciativa para desbloquear el trabajo, investigando proyectos de cursos anteriores y aprendiendo de forma autónoma aspectos que desconocía hasta entonces, como la estructura y gestión de proyectos Maven, incluyendo la creación y organización de proyectos multi-módulo, así como el flujo completo de trabajo en GitHub (gestión de issues, commits referenciados, gestión de ramas, pull requests y versionado mediante tags). Además de mi trabajo técnico, asumí tareas de coordinación y seguimiento, aplicando de forma estricta el plan de gestión de la configuración, elaborando documentación explicativa para el equipo y supervisando la correcta ejecución de cada iteración del PUD, lo que resultó clave para que el proyecto pudiera avanzar y cumplir con los plazos.  
+
+Desde el punto de vista del aprendizaje, este laboratorio ha sido especialmente exigente y formativo. He mejorado notablemente en la organización de proyectos reales, en el uso de herramientas de gestión de la configuración y en la importancia de definir y seguir procesos claros cuando se trabaja en equipo, siendo de gran utilidad cuando me incorpore al mundo laboral. Además, he desarrollado habilidades de coordinacion, comunicación y toma de decisiones bajo presión, y he tomado mayor consciencia de mis propios límites y la importancia de equilibrar el esfuerzo dedicado a proyectos con el bienestar personal. 
+
+En conclusión, considero que mi contribución ha sido significativa, especialmente este último mes, donde asumí responsabilidades adicionales para garantizar una entrega consistente. Por ese motivo, considero que la nota individual que merezco es 9. 
+
+
+### Evaluación asignatura: 
+Considero que esta asignatura, y en especial, el laboratorio, ofrecen una experiencia muy cercana a un entorno real de trabajo en ingeniería del software. A lo largo del proyecto no solo se abordan aspectos técnicos, sino que también aspectos como la planificación, el trabajo en equipo y la toma de decisiones bajo presión. 
+
+La carga de trabajo es elevada, y en algunos momentos, difícil de compaginar con el resto de las asignaturas del semestre. Sin embargo, con el aprendizaje obtenido, ese esfuerzo vale la pena. Este proyecto me ha permitido aprender cómo se gestionan proyectos complejos, la importancia de seguir procesos bien definidos y coordinarse de forma constante para cumplir con los objetivos.
+
+
+### Consejos para futuros estudiantes:
+Como consejo a los estudiantes de próximos cursos, recomendaría no caer en la tentación de asumir más responsabilidades de las razonables cuando el proyecto se atasca. Es preferible buscar desde el inicio una implicación equilibrada entre todos los miembros, comunicar los problemas a tiempo y buscar soluciones conjuntas antes de que la situación se vuelva crítica. Aprender a poner límites y proteger el bienestar personal es una parte fundamental del aprendizaje que ofrece esta asignatura.  
+
+
