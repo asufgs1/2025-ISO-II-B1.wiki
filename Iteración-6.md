@@ -64,6 +64,50 @@ Aplicación Servidor:
 
 <img width="325" height="345" alt="image" src="https://github.com/user-attachments/assets/0e28f97d-8a0d-4fef-8a42-ef9325e2994f" />
 
+---
+
+## Código Generado
+
+El código está disponible en las siguientes ramas:
+
+**Aplicación Servidor:**
+- Rama:
+
+---
+
+##  Pruebas
+
+**👤 Realizado por:** Adrián
+
+En esta fase se probó el código implementado utilizando pruebas unitarias con **JUnit**.
+
+### ✅ Resultados de las Pruebas
+
+####  Aplicación Servidor:
+Todas las pruebas se ejecutaron con éxito:
+
+
+
+
+
+
+---
+
+## 📊 Resumen de la Iteración 3
+
+| Fase | Responsables | Estado | Observaciones |
+|-------|------------|--------|--------------|
+| Requisitos | Imane | ✅ Completado | Análisis textual |
+| Análisis | Imane | ✅ Completado | Diagramas de clases de análisis creados |
+| Diseño | Imane | ✅ Completado | Diagramas de clases y secuencia de diseño finalizados |
+| Implementación | Victor | ✅ Completado | Ingeniería directa aplicada, código generado |
+| Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas |
+
+**⏱️ Horas Totales:** 18 h  
+**💰 Coste Total:** 820 €  
+**📅 Duración:** 1 día y 3 horas
+
+
 
 
 
