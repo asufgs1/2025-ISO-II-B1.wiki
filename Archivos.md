@@ -15,7 +15,7 @@
 - **[Ver todos los Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas)**
 
 ### Por Componente
-*Cada requisito pertenece a un componente y contiene sus diagramas UML específicos*
+*Cada carpeta contiene varios requisitos, y cada requisito incluye sus diagramas UML específicos*
 
 | Componente | Enlace |
 |------------|--------|
