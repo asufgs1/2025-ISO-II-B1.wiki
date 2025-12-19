@@ -15,7 +15,9 @@
 - **[Ver todos los Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas)**
 
 ### Por Componente
-| Componente | Descripción | Enlace |
-|------------|-------------|--------|
-| 🖥️ Cliente | Diagramas organizados por requisito. Cada requisito contiene sus diagramas UML correspondientes | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Cliente)** |
-| ⚙️ Servidor | Diagramas organizados por requisito. Cada requisito contiene sus diagramas UML correspondientes | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Servidor)** |
+*Cada requisito pertenece a un componente y contiene sus diagramas UML específicos*
+
+| Componente | Enlace |
+|------------|--------|
+| 🖥️ Cliente | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Cliente)** |
+| ⚙️ Servidor | **[Ver Diagramas](https://github.com/asufgs1/2025-ISO-II-B1/tree/Documentaci%C3%B3n/doc/Diagramas/Servidor)** |
