@@ -71,7 +71,7 @@ Aplicación Servidor:
 El código está disponible en las siguientes ramas:
 
 **Aplicación Servidor:**
-- Rama: src/Cliente/Componente06
+- Rama: [Componente06](src/Cliente/Componente06)
 
 ---
 
