@@ -24,7 +24,19 @@ El análisis textual describe los flujos principales y alternativos del caso de 
 Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp del servidor:
 
 Vista Estática - Diagrama de Clases de Análisis
+Aplicación Cliente:
 
 <img width="1025" height="538" alt="image" src="https://github.com/user-attachments/assets/d8e9977a-53a6-44a7-80b1-605c83527c0d" />
+
+## Diseño
+👤 Realizado por: Adrián
+
+Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp del servidor:
+
+Vista Estática - Diagrama de Clases de Diseño
+Aplicación Cliente:
+
+<img width="1738" height="601" alt="image" src="https://github.com/user-attachments/assets/4e1ac731-7412-45fb-8fe5-028a08945dbe" />
+
 
 
