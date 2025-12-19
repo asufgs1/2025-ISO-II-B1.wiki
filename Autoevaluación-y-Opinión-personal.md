@@ -1,3 +1,24 @@
+## AUTOEVALUACIÓN IMANE
+
+## Autoevaluación personal
+
+Las primeras semanas fueron complicadas porque nadie entendía qué hacer. Decidí tomar la iniciativa: busqué proyectos de años anteriores, pregunté a profesores y consulté recursos adicionales. Ante la falta de dirección, asumí responsabilidades más allá de mi rol como secretaria, coordinando el equipo, asignando y haciendo seguimiento de tareas, resolviendo problemas y realizando trabajo adicional más allá de mi iteración y parte teórica asignada.
+
+Esto significó asumir una parte significativa del trabajo general del proyecto, que estaba diseñado para 6 personas pero fue realizado principalmente por Adrián y yo.
+
+**Creo que merezco un 9** por completar mis tareas individuales, asumir funciones de liderazgo que no correspondían a mi rol, y trabajar bajo considerable presión para garantizar que el proyecto se entregara completo y a tiempo. Aprendí mucho sobre Maven, Git, jUnit y especialmente sobre liderazgo: que este viene de la actitud y el compromiso, no solo del rol asignado.
+
+## Evaluación de la asignatura
+
+La asignatura ha sido muy valiosa técnicamente: aprendí Maven, Git, desarrollo completo de software y testing. Sin embargo, la carga de trabajo ha sido considerable, especialmente cuando el equipo no funciona bien. El proyecto refleja situaciones reales de trabajo en equipo que enfrentaremos profesionalmente.
+
+**Creo que debería implementarse un sistema de evaluación con porcentaje de participación individual.** Es injusto que todos los miembros reciban la misma nota cuando la distribución del trabajo es tan desigual. En nuestro caso, la distribución del trabajo fue claramente desigual: Adrián y yo asumimos el 70-80% del trabajo adicional del proyecto. Víctor y Chorouk participaron constantemente en reuniones y ayudaron con las iteraciones. Sergey y Arturo tuvieron participación muy limitada hasta las últimas semanas. Aunque reconozco que todos hicieron alguna contribución y sería injusto decir que su participación fue cero, también sería injusto que todos recibamos la misma nota cuando algunos asumimos responsabilidades y cargas de trabajo significativamente mayores. Un sistema que permita evaluar la participación real de cada miembro haría la calificación más justa y reflejaría mejor el esfuerzo individual.
+
+## Consejos para futuros alumnos
+
+Tomen iniciativa desde el principio: busquen proyectos anteriores y pregunten desde la primera semana. Establezcan expectativas claras de lo que se espera de cada miembro. Comuniquen constantemente porque los problemas pequeños se vuelven grandes. No dejen todo para el final y sigan el calendario. Si el proyecto no avanza, asuman responsabilidad y tomen la iniciativa. Documenten todo con actas claras. Sean proactivos y anticipen problemas. Y lo más importante: no tengan miedo de hablar sobre distribución desigual del trabajo, comuníquenlo al equipo o profesores si es necesario.
+
+
 ## AUTOEVALUACIÓN VÍCTOR
 
 ### Autoevaluación personal:
