@@ -57,7 +57,7 @@ Aplicación Cliente:
 ## Implementación
 👤 Realizado por: Victor
 
-En esta fase se generaron los métodos y clases definidos en los diagramas de diseño correspondientes al Grupo Funcional GF2 – Integración con sistemas de gestión académica, aplicando Ingeniería Directa (Forward Engineering) en el entorno de desarrollo Eclipse.
+En esta fase se generaron los métodos y clases definidos en los diagramas de diseño aplicando Ingeniería Directa (Forward Engineering) en el entorno de desarrollo Eclipse.
 
 Diagrama de Clases de Implementación
 Aplicación Servidor:
