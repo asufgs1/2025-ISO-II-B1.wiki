@@ -37,6 +37,7 @@
 ### Autoevaluación
 * [Diario del proyecto](Diario-del-proyecto)
 * [Autoevaluación](Autoevaluación-y-Opinión-personal)
+* [Autoevaluación grupal](Autoevaluación-grupal)
 
 ### Problemas y Repositorios
 * [Problema 1](Problema-1)
