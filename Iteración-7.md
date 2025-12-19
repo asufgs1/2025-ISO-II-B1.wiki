@@ -16,7 +16,7 @@ Este iteración desarrolla un requisito de la Fase de Construcción la cual desa
 
 
 ## Requisitos
-👤 Realizado por: Adrián
+👤 Realizado por: Sergey
 
 Esta fase incluye el desarrollo de las siguientes tareas en el archivo .vpp:
 
@@ -28,7 +28,7 @@ El análisis textual describe los flujos principales y alternativos del caso de 
 ---
 
 ## Análisis
-👤 Realizado por: Adrián
+👤 Realizado por: Sergey
 
 Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp del servidor:
 
@@ -41,7 +41,7 @@ Aplicación Cliente:
 ---
 
 ## Diseño
-👤 Realizado por: Adrián
+👤 Realizado por: Sergey
 
 Esta fase incluye el desarrollo de las siguientes tareas en los archivos .vpp del servidor:
 
