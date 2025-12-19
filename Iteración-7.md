@@ -53,3 +53,59 @@ Aplicación Cliente:
 
 <img width="1564" height="565" alt="image" src="https://github.com/user-attachments/assets/7907c6b0-6763-46d8-a5e4-e26e92b17305" />
 
+---
+
+## Implementación
+👤 Realizado por: Victor
+
+En esta fase se generaron los métodos y clases definidos en los diagramas de diseño correspondientes al Grupo Funcional GF2 – Integración con sistemas de gestión académica, aplicando Ingeniería Directa (Forward Engineering) en el entorno de desarrollo Eclipse.
+
+Diagrama de Clases de Implementación
+Aplicación Servidor:
+
+<img width="313" height="230" alt="image" src="https://github.com/user-attachments/assets/3c04e4c0-00b1-410e-b293-cea9f414adab" />
+
+
+---
+
+## Código Generado
+
+El código está disponible en las siguientes ramas:
+
+**Aplicación Cliente:**
+- Rama: [Componente 06](https://github.com/asufgs1/2025-ISO-II-B1/tree/ClienteComponente03/src/Cliente/Componente07)
+
+---
+
+##  Pruebas
+
+**👤 Realizado por:** Adrián
+
+En esta fase se probó el código implementado utilizando pruebas unitarias con **JUnit**.
+
+### ✅ Resultados de las Pruebas
+
+####  Aplicación Servidor:
+Todas las pruebas se ejecutaron con éxito:
+
+
+
+
+
+
+---
+
+## 📊 Resumen de la Iteración 7
+
+| Fase | Responsables | Estado | Observaciones |
+|-------|------------|--------|--------------|
+| Requisitos | Imane | ✅ Completado | Análisis textual |
+| Análisis | Imane | ✅ Completado | Diagramas de clases de análisis creados |
+| Diseño | Imane | ✅ Completado | Diagramas de clases y secuencia de diseño finalizados |
+| Implementación | Victor | ✅ Completado | Ingeniería directa aplicada, código generado |
+| Pruebas | Adrián | ✅ Completado | Todas las pruebas unitarias pasadas |
+
+**⏱️ Horas Totales:** 18 h  
+**💰 Coste Total:** 880 €  
+**📅 Duración:** 1 día y 3 horas
+
